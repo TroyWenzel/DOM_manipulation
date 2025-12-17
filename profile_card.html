@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Profile Card Builder</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="profile_card.js" defer></script>
+</head>
+<body class="light-theme">
+    <div class="container">
+        <h1>Profile Card Builder</h1>
+        
+        <div class="controls">
+            <input type="text" id="name-input" placeholder="Enter name">
+            <input type="text" id="title-input" placeholder="Enter job title">
+            <input type="text" id="bio-input" placeholder="Enter bio">
+            <button id="update-card">Update Card</button>
+            <button id="toggle-theme">Toggle Theme</button>
+            <button id="change-colors">Change Colors</button>
+        </div>
+        
+        <div id="profile-card" class="profile-card">
+            <img id="profile-image" src="https://via.placeholder.com/150" alt="Profile Image">
+            <h2 id="profile-name">Your Name</h2>
+            <h3 id="profile-title">Your Title</h3>
+            <p id="profile-bio">Your bio goes here...</p>
+            <div id="update-counter" class="update-counter hidden"></div>
+        </div>
+    </div>
+    
+</body>
+</html>

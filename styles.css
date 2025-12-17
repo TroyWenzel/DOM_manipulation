@@ -1,0 +1,73 @@
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.profile-card {
+    border: 2px solid #333;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+.controls input,
+.controls button {
+    margin: 5px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.hidden {
+    display: none;
+}
+
+.light-theme {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.dark-theme {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border-color: #666;
+}
+
+.dark-theme .profile-card {
+    border-color: #666;
+    background-color: #2a2a2a;
+}
+
+.dark-theme .controls input,
+.dark-theme .controls button {
+    background-color: #333;
+    color: #f0f0f0;
+    border-color: #555;
+}
+
+.update-counter {
+    margin-top: 15px;
+    padding: 8px;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.dark-theme .update-counter {
+    background-color: #333;
+    color: #f0f0f0;
+}
